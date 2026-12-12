@@ -41,14 +41,23 @@ function fila(p) {
   return li;
 }
 
+function etapa(x) {
+  const li = el("li"), t = el("div");
+  t.append(el("h3", "", x.puesto), el("p", "empresa", x.empresa), el("p", "texto", x.texto), el("p", "tec", x.tecnologias.join(", ")));
+  li.append(el("span", "fechas", x.fechas), t);
+  return li;
+}
+
 for (const g of GRUPOS) {
+  const proyectos = g.proyectos || [];
   const s = el("section", "grupo ancho"), c = el("div", "cabeza"), k = el("span", "letra", g.tecla);
   s.id = g.id;
   k.setAttribute("aria-hidden", "true");
   c.append(k, el("h2", "", g.nombre));
-  s.append(c, el("p", "sub", g.texto), ...g.proyectos.filter(p => p.destacado).map(grande));
-  const resto = g.proyectos.filter(p => !p.destacado);
+  s.append(c, el("p", "sub", g.texto), ...proyectos.filter(p => p.destacado).map(grande));
+  const resto = proyectos.filter(p => !p.destacado);
   if (resto.length) { const ul = el("ul", "lista"); ul.append(...resto.map(fila)); s.append(ul); }
+  if (g.experiencia) { const ol = el("ol", "ruta"); ol.append(...g.experiencia.map(etapa)); s.append(ol); }
   document.getElementById("grupos").append(s);
 }
 

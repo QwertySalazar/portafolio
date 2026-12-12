@@ -22,6 +22,15 @@ const GRUPOS = [
         enlaces: [{ texto: "Ver código", url: "https://github.com/QwertySalazar/maya-tours-roma" }]
       },
       {
+        nombre: "Nexfood", anio: "2026", destacado: true, imagen: "img/nexfood.webp",
+        texto: "Menú digital con más de 220 productos, pensado para el móvil. Tiene buscador, carrito, envío del pedido por WhatsApp y ticket en PDF.",
+        tecnologias: ["JavaScript", "HTML", "CSS", "jsPDF"],
+        enlaces: [
+          { texto: "Abrir Nexfood", url: "https://qwertysalazar.github.io/nexfood/" },
+          { texto: "Ver código", url: "https://github.com/QwertySalazar/nexfood" }
+        ]
+      },
+      {
         nombre: "PRODEF", anio: "2023", imagen: "img/prodef.webp",
         texto: "Web de una empresa de préstamos. Trabajé en ella y en su intranet desde el área de sistemas.",
         tecnologias: ["HTML", "CSS", "JavaScript"]
@@ -43,6 +52,11 @@ const GRUPOS = [
         tecnologias: ["PHP", "Laravel", "MySQL", "Tailwind CSS"]
       },
       {
+        nombre: "Control Delivery", anio: "2026",
+        texto: "Software de gestión para organizar pedidos sobre un mapa. En desarrollo.",
+        tecnologias: ["JavaScript", "Leaflet", "MQTT", "Kotlin"]
+      },
+      {
         nombre: "BODE", anio: "2022",
         texto: "Buscador de boletas y facturas guardadas en el servidor.",
         tecnologias: ["PHP", "HTML", "CSS"]
@@ -50,22 +64,23 @@ const GRUPOS = [
     ]
   },
   {
-    tecla: "R", id: "restaurantes", nombre: "Restaurantes",
-    texto: "Programo el software con el que los negocios de comida reciben y organizan sus pedidos.",
-    proyectos: [
+    tecla: "R", id: "recorrido", nombre: "Recorrido",
+    texto: "Dónde he trabajado y qué construí en cada sitio.",
+    experiencia: [
       {
-        nombre: "Control Delivery", anio: "2026",
-        texto: "Software para que una empresa organice sus pedidos y repartidores en un mapa. En desarrollo.",
-        tecnologias: ["JavaScript", "Leaflet", "MQTT", "Kotlin"]
+        fechas: "abr. 2023 – jul. 2023", puesto: "Desarrollador de software", empresa: "COOPAC Norandino",
+        texto: "Mejoré el sistema virtual de quejas y reclamos. Desarrollé un sistema interno para solicitudes, incidencias, vacaciones y manuales.",
+        tecnologias: ["Laravel 8", "PHP", "MySQL", "SQL Server"]
       },
       {
-        nombre: "Nexfood", anio: "2026", destacado: true, imagen: "img/nexfood.webp",
-        texto: "Menú digital con más de 220 productos. El cliente pide desde el móvil, el pedido llega por WhatsApp y el repartidor recibe su tirilla en PDF.",
-        tecnologias: ["JavaScript", "HTML", "CSS", "jsPDF"],
-        enlaces: [
-          { texto: "Abrir Nexfood", url: "https://qwertysalazar.github.io/nexfood/" },
-          { texto: "Ver código", url: "https://github.com/QwertySalazar/nexfood" }
-        ]
+        fechas: "nov. 2022 – mar. 2023", puesto: "Auxiliar de sistemas", empresa: "PRODEF SAC",
+        texto: "Mejoré la web y la intranet de la empresa, optimicé búsquedas de datos y corregí vulnerabilidades.",
+        tecnologias: ["PHP", "SQL Server", "JavaScript", "C#"]
+      },
+      {
+        fechas: "may. 2020 – ene. 2021", puesto: "Cofundador y CEO", empresa: "Softciety",
+        texto: "Startup de software creada con compañeros de universidad. Traté con los clientes, diseñé las bases de datos y programé las API.",
+        tecnologias: ["PHP", "Laravel", "MySQL", "JavaScript"]
       }
     ]
   },

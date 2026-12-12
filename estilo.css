@@ -65,10 +65,12 @@ h2{font-size:clamp(2rem,5.4vw,3.7rem);letter-spacing:-.02em}
 .bio{display:grid;gap:1rem;align-content:start}
 .bio p{max-width:56ch}
 .bio .grande{font:700 clamp(1.45rem,3vw,2.1rem)/1.25 Chakra,sans-serif;color:#fff;text-wrap:balance}
-.ruta{list-style:none;margin:.8rem 0 0;padding:0}
-.ruta li{display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding:.8rem 0;border-top:1px solid var(--linea)}
-.ruta li>span{color:var(--cian);font:500 1rem/1.6 Chakra,sans-serif}
-.ruta strong{display:block;color:#fff}
+.ruta{list-style:none;margin:2.2rem 0 0;padding:0;border-left:3px solid var(--amarillo)}
+.ruta li{position:relative;display:grid;gap:.5rem;padding:0 0 2.6rem 1.6rem}
+.ruta li:last-child{padding-bottom:0}
+.ruta li::before{content:"";position:absolute;left:-10px;top:.35rem;width:17px;height:17px;background:var(--amarillo);border:4px solid var(--noche);transform:rotate(45deg)}
+.fechas{color:var(--cian);font:500 1.05rem/1.5 Chakra,sans-serif}
+.empresa{margin-top:.25rem;color:var(--amarillo);font:700 1.15rem/1.4 Chakra,sans-serif}
 .panel,.lista li{position:relative;isolation:isolate;background:var(--linea);clip-path:var(--corte);padding:1.4rem}
 .panel::before,.lista li::before{content:"";position:absolute;inset:1px;z-index:-1;background:var(--panel);clip-path:var(--corte)}
 .panel h3{font-size:1.35rem}
@@ -79,7 +81,7 @@ h2{font-size:clamp(2rem,5.4vw,3.7rem);letter-spacing:-.02em}
 .nivel em{width:5.4rem;margin-left:.6rem;color:var(--suave);font-style:normal;font-weight:400;font-size:.92rem}
 .n1 i:nth-child(-n+1),.n2 i:nth-child(-n+2){background:var(--cian)}
 .n3 i{background:var(--amarillo)}
-.mision{display:grid;gap:1.2rem;align-items:center;padding:1.5rem 1.4rem;background:var(--amarillo);color:#07080d;clip-path:var(--corte)}
+.mision{margin-top:.8rem;display:grid;gap:1.2rem;align-items:center;padding:1.5rem 1.4rem;background:var(--amarillo);color:#07080d;clip-path:var(--corte)}
 .mision h3{color:#07080d;font-size:clamp(1.35rem,2.8vw,1.9rem)}
 .mision p{margin-top:.4rem;font-weight:500;max-width:60ch}
 
@@ -122,7 +124,8 @@ h3{font-size:clamp(1.55rem,3vw,2.3rem)}
   .tecla{min-height:7.4rem;padding:.8rem 1rem}
   .tecla b{font-size:2.9rem}
   .ficha{grid-template-columns:1.25fr 1fr;gap:2.5rem}
-  .mision{grid-column:1/-1;grid-template-columns:1fr auto;padding:1.8rem 2.4rem 1.8rem 1.8rem}
+  .mision{margin-top:1rem;padding:1.6rem 1.8rem}
+  .ruta li{grid-template-columns:13rem 1fr;gap:2rem;padding-left:2.2rem}
   .lista{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
   /* La ficha de texto pisa la captura */
   .destacado{grid-template-columns:repeat(12,1fr);align-items:end;margin-top:3rem}
